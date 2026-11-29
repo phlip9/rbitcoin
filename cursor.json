@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
-  "new_skip": 4914,
-  "old_index": 20462,
-  "old_name": "crates/rbitcoin-store/src/hashhead.rs:28:43: replace + with -",
-  "new_cap_used": false,
+  "new_skip": 5258,
+  "old_index": 20781,
+  "old_name": "crates/rbitcoin-store/src/head_resolve_pick.rs:25:5: replace next_id_shot -> Vec<Fk> with vec![]",
+  "new_cap_used": true,
   "run_id": "46240407645",
   "new_len": 11813,
   "old_len": 27112,
-  "new_remaining": 6899,
-  "old_remaining": 27112,
-  "completed_new": 0,
-  "completed_old": 0
+  "new_remaining": 6555,
+  "old_remaining": 26793,
+  "completed_new": 344,
+  "completed_old": 319
 }
