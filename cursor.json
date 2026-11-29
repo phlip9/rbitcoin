@@ -3,12 +3,12 @@
   "new_skip": 4914,
   "old_index": 20462,
   "old_name": "crates/rbitcoin-store/src/hashhead.rs:28:43: replace + with -",
-  "new_cap_used": true,
-  "run_id": "46125970467",
+  "new_cap_used": false,
+  "run_id": "46240407645",
   "new_len": 11813,
   "old_len": 27112,
   "new_remaining": 6899,
-  "old_remaining": 26854,
+  "old_remaining": 27112,
   "completed_new": 0,
-  "completed_old": 258
+  "completed_old": 0
 }
