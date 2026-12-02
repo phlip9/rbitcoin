@@ -1952,3 +1952,71 @@ MISSED   crates/rbitcoin-store/src/io_handle.rs:644:37: replace == with != in wi
 MISSED   crates/rbitcoin-store/src/io_handle.rs:647:24: delete - in win_xfer in 3s build + 10s test
 MISSED   crates/rbitcoin-store/src/io_handle.rs:662:5: replace win_set_eof -> std::io::Result<()> with Ok(()) in 3s build + 9s test
 MISSED   crates/rbitcoin-store/src/io_handle.rs:689:11: replace == with != in win_set_eof in 3s build + 10s test
+# 46693981071 2 c616c429805e4b918ec2f038fef9e0b5dcae89f2
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:75:45: delete - in 125s build + 111s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:80:9: replace IocpEngine::open -> Result<Self, StoreError> with Ok(Default::default()) in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:99:9: replace IocpEngine::associate -> Result<(), StoreError> with Ok(()) in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:140:9: replace IocpEngine::push_pread -> Result<(), StoreError> with Ok(()) in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:157:9: replace IocpEngine::push_pwrite -> Result<(), StoreError> with Ok(()) in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:185:9: replace IocpEngine::issue -> Result<(), StoreError> with Ok(()) in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:190:31: replace >> with << in IocpEngine::issue in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:204:15: replace == with != in IocpEngine::issue in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:207:20: replace != with == in IocpEngine::issue in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:222:9: replace IocpEngine::harvest_ready -> Vec<(u64, i32)> with vec![] in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:222:9: replace IocpEngine::harvest_ready -> Vec<(u64, i32)> with vec![(0, 0)] in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:222:9: replace IocpEngine::harvest_ready -> Vec<(u64, i32)> with vec![(0, 1)] in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:222:9: replace IocpEngine::harvest_ready -> Vec<(u64, i32)> with vec![(0, -1)] in 0s build + 108s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:222:9: replace IocpEngine::harvest_ready -> Vec<(u64, i32)> with vec![(1, 0)] in 0s build + 108s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:222:9: replace IocpEngine::harvest_ready -> Vec<(u64, i32)> with vec![(1, 1)] in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:222:9: replace IocpEngine::harvest_ready -> Vec<(u64, i32)> with vec![(1, -1)] in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:227:9: replace IocpEngine::wait_one_cqe_timeout -> bool with true in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:227:9: replace IocpEngine::wait_one_cqe_timeout -> bool with false in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:230:9: delete ! in IocpEngine::wait_one_cqe_timeout in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:235:9: replace IocpEngine::wait_idle -> Result<(), StoreError> with Ok(()) in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:241:9: replace IocpEngine::poll with () in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:254:29: replace == with != in IocpEngine::poll in 0s build + 108s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:256:17: delete - in IocpEngine::poll in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:261:27: replace == with != in IocpEngine::poll in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:272:9: replace <impl Drop for IocpEngine>::drop with () in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:272:12: delete ! in <impl Drop for IocpEngine>::drop in 0s build + 109s test
+MISSED   crates/rbitcoin-store/src/io_session_pool.rs:182:53: replace == with != in PoolEngine::wait_one_cqe_timeout in 126s build + 110s test
+MISSED   crates/rbitcoin-store/src/io_session_pool.rs:185:50: replace + with - in PoolEngine::wait_one_cqe_timeout in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/io_session_pool.rs:186:28: replace && with || in PoolEngine::wait_one_cqe_timeout in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/io_session_pool.rs:197:31: replace && with || in PoolEngine::wait_one_cqe_timeout in 12s build + 109s test
+MISSED   crates/rbitcoin-store/src/point_table.rs:86:39: replace && with || in put_spend_on_create_at in 123s build + 109s test
+MISSED   crates/rbitcoin-store/src/point_table.rs:86:21: replace == with != in put_spend_on_create_at in 11s build + 110s test
+MISSED   crates/rbitcoin-store/src/point_table.rs:86:52: replace == with != in put_spend_on_create_at in 12s build + 109s test
+MISSED   crates/rbitcoin-store/src/readonly_map.rs:93:9: replace ReadonlyMap::as_ptr -> *const u8 with Default::default() in 126s build + 109s test
+MISSED   crates/rbitcoin-store/src/readonly_map.rs:98:9: replace ReadonlyMap::map_len -> usize with 0 in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/readonly_map.rs:102:36: replace > with < in ReadonlyMap::set_fingerprint_range in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/readonly_map.rs:118:9: replace <impl Drop for ReadonlyMap>::drop with () in 11s build + 110s test
+MISSED   crates/rbitcoin-store/src/readonly_map.rs:147:22: replace || with && in unmap in 11s build + 110s test
+MISSED   crates/rbitcoin-store/src/readonly_map.rs:147:29: replace == with != in unmap in 11s build + 110s test
+MISSED   crates/rbitcoin-store/src/readonly_map.rs:159:5: replace map_readonly -> std::io::Result<*mut u8> with Ok(Default::default()) in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/readonly_map.rs:183:5: replace unmap with () in 12s build + 109s test
+MISSED   crates/rbitcoin-store/src/readonly_map.rs:223:5: replace map_readonly -> std::io::Result<*mut u8> with Ok(Default::default()) in 11s build + 108s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:259:15: replace < with <= in carve_gap_into_freelist in 126s build + 111s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:432:17: replace <= with > in sorted_main_shard_path in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:484:38: replace || with && in sh_unsorted_extract_in_progress in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:487:29: replace || with && in sh_unsorted_extract_in_progress in 11s build + 110s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:591:32: replace && with || in open_sealed_sorted_ovf in 11s build + 110s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:680:34: replace && with || in sharded_body_n_shards in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:710:45: replace * with + in 12s build + 108s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:710:45: replace * with / in 13s build + 110s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:710:38: replace * with + in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:710:38: replace * with / in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:733:30: replace < with <= in read_sh_page_bytes in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:736:55: delete - in read_sh_page_bytes in 11s build + 110s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:753:14: replace < with > in extend_page_entries in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:814:18: replace > with == in follow_page_chain in 12s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:814:18: replace > with >= in follow_page_chain in 11s build + 110s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:843:18: replace > with == in collect_linked_pages in 12s build + 111s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:843:18: replace > with >= in collect_linked_pages in 12s build + 111s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:885:43: replace || with && in collect_extent_then_tail in 11s build + 111s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:885:15: replace || with && in collect_extent_then_tail in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:885:24: replace > with == in collect_extent_then_tail in 12s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:885:24: replace > with < in collect_extent_then_tail in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:885:24: replace > with >= in collect_extent_then_tail in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:885:73: replace > with == in collect_extent_then_tail in 11s build + 109s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:885:73: replace > with < in collect_extent_then_tail in 12s build + 108s test
+MISSED   crates/rbitcoin-store/src/scripthash.rs:885:73: replace > with >= in collect_extent_then_tail in 11s build + 108s test
