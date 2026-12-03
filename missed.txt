@@ -2020,3 +2020,44 @@ MISSED   crates/rbitcoin-store/src/scripthash.rs:885:24: replace > with >= in co
 MISSED   crates/rbitcoin-store/src/scripthash.rs:885:73: replace > with == in collect_extent_then_tail in 11s build + 109s test
 MISSED   crates/rbitcoin-store/src/scripthash.rs:885:73: replace > with < in collect_extent_then_tail in 12s build + 108s test
 MISSED   crates/rbitcoin-store/src/scripthash.rs:885:73: replace > with >= in collect_extent_then_tail in 11s build + 108s test
+# 46981294332 1 e2b5688b0bb32db20e00e4c0f7d1296a2cf70ef3
+MISSED   crates/rbitcoin-net/src/test_accept.rs:189:15: replace > with >= in package_precheck in 8s build + 63s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:216:5: replace lane_test_gate_enabled -> bool with true in 116s build + 64s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:238:5: replace take_lane_exemption -> bool with false in 9s build + 63s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:261:54: replace == with != in take_lane_exemption in 13s build + 63s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:270:18: delete ! in lane_send_guard in 12s build + 63s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:283:5: replace lane_send_guard -> Option<std::sync::MutexGuard<'static, ()>> with Some(MutexGuard::new()) in 8s build + 63s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:283:5: replace lane_send_guard -> Option<std::sync::MutexGuard<'static, ()>> with Some(MutexGuard::from_iter([()])) in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:283:5: replace lane_send_guard -> Option<std::sync::MutexGuard<'static, ()>> with Some(MutexGuard::new(())) in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:283:5: replace lane_send_guard -> Option<std::sync::MutexGuard<'static, ()>> with Some(MutexGuard::from(())) in 8s build + 63s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:315:5: replace lane_exclusive_notify -> &'static tokio::sync::Notify with Box::leak(Box::new(Default::default())) in 10s build + 63s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:551:10: replace == with != in release_lane_hold in 10s build + 63s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:432:20: replace & with | in tx_has_bip68_time_lock in 9s build + 63s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:432:20: replace & with ^ in tx_has_bip68_time_lock in 8s build + 63s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:799:5: replace api_script_lane_permits -> usize with 1 in 8s build + 63s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:799:56: replace / with % in api_script_lane_permits in 9s build + 63s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:799:56: replace / with * in api_script_lane_permits in 9s build + 63s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1208:9: replace <impl Drop for TentativeGuardRef<'_>>::drop with () in 14s build + 64s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1673:22: replace != with == in <impl Drop for TemplateHold<'_>>::drop in 14s build + 64s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1728:9: delete match arm AcceptError::Policy(p) in failed_in_scripts in 16s build + 63s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1788:13: replace || with && in SettleGate::wait_even in 16s build + 64s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1787:13: replace || with && in SettleGate::wait_even in 8s build + 64s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:2856:25: replace match guard g.next_release > cursor with true in MempoolHub::take_released_invs in 9s build + 64s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:2853:44: replace > with >= in MempoolHub::take_released_invs in 9s build + 64s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:785:29: replace - with + in ScriptHashHead::for_each_occupied in 141s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:786:53: replace * with / in ScriptHashHead::for_each_occupied in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:808:9: replace ScriptHashHead::flush -> Result<(), StoreError> with Ok(()) in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/scripthash_head.rs:818:9: replace ScriptHashHead::flush_async -> Result<(), StoreError> with Ok(()) in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:157:19: replace > with == in pack8 in 139s build + 107s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:157:19: replace > with >= in pack8 in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:163:36: replace || with && in pack8 in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:163:21: replace > with == in pack8 in 14s build + 106s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:163:21: replace > with >= in pack8 in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:163:57: replace > with == in pack8 in 13s build + 107s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:163:57: replace > with >= in pack8 in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:169:17: replace | with ^ in pack8 in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:168:17: replace | with ^ in pack8 in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:167:17: replace | with ^ in pack8 in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:172:27: replace > with == in pack8 in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:172:27: replace > with >= in pack8 in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/scripthash_layout.rs:175:41: replace | with ^ in pack8 in 3s build + 9s test
