@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
   "new_skip": 6301,
-  "old_index": 22199,
-  "old_name": "crates/rbitcoin-store/src/scripthash_materialize.rs:75:38: replace << with >>",
+  "old_index": 23011,
+  "old_name": "crates/rbitcoin-store/src/segmented_head.rs:313:9: replace SegmentedTxHead::first_fks_snapshot -> Vec<u64> with vec![]",
   "new_cap_used": true,
   "run_id": "46981294332",
   "new_len": 15364,
   "old_len": 26472,
   "new_remaining": 9063,
-  "old_remaining": 26325,
-  "completed_new": 310,
-  "completed_old": 147
+  "old_remaining": 25660,
+  "completed_new": 0,
+  "completed_old": 812
 }
