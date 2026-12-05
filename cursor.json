@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
-  "new_skip": 6735,
-  "old_index": 24032,
-  "old_name": "crates/rbitcoin-store/src/tx_head_mphf.rs:49:18: replace > with == in group_assigned_pairs",
+  "new_skip": 7262,
+  "old_index": 24271,
+  "old_name": "crates/rbitcoin-store/src/tx_table/mod.rs:496:9: replace OutputRecord::skip_at -> Result<usize, StoreError> with Ok(0)",
   "new_cap_used": true,
-  "run_id": "47244073641",
+  "run_id": "47499343336",
   "new_len": 15364,
   "old_len": 26472,
-  "new_remaining": 8629,
-  "old_remaining": 25721,
-  "completed_new": 0,
-  "completed_old": 751
+  "new_remaining": 8102,
+  "old_remaining": 26233,
+  "completed_new": 527,
+  "completed_old": 239
 }
