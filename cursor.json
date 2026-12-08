@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
-  "new_skip": 8245,
-  "old_index": 26414,
-  "old_name": "crates/rbitcoin-test/src/overlay.rs:125:35: replace + with - in spawn_node",
+  "new_skip": 8622,
+  "old_index": 875,
+  "old_name": "crates/rbitcoin-consensus/src/script_pool.rs:811:5: replace idle_waiter_count -> usize with 1",
   "new_cap_used": true,
-  "run_id": "47785455423",
+  "run_id": "48048411663",
   "new_len": 15364,
   "old_len": 26472,
-  "new_remaining": 7119,
-  "old_remaining": 25797,
-  "completed_new": 0,
-  "completed_old": 675
+  "new_remaining": 6742,
+  "old_remaining": 25539,
+  "completed_new": 377,
+  "completed_old": 933
 }
