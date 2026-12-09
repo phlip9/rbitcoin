@@ -3105,3 +3105,7 @@ MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:655:27: replace - with + i
 MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:655:27: replace - with / in run_pair_loads in 13s build + 94s test
 MISSED   crates/rbitcoin-query/src/header_read.rs:113:17: replace > with >= in next_block_mintime in 17s build + 95s test
 MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:622:16: replace || with && in collect_height_band in 122s build + 25s test
+# 48297312007 2 e2b5688b0bb32db20e00e4c0f7d1296a2cf70ef3
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1235:5: replace take_lookup_wave_faults -> u64 with 0 in 98s build + 21s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1235:5: replace take_lookup_wave_faults -> u64 with 1 in 4s build + 21s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1572:13: replace < with <= in split_wave_into_load_batches_kind in 3s build + 21s test
