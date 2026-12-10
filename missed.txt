@@ -3109,3 +3109,90 @@ MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:622:16: replace || with && in col
 MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1235:5: replace take_lookup_wave_faults -> u64 with 0 in 98s build + 21s test
 MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1235:5: replace take_lookup_wave_faults -> u64 with 1 in 4s build + 21s test
 MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1572:13: replace < with <= in split_wave_into_load_batches_kind in 3s build + 21s test
+# 48573080089 1 6dbb2f2ec774095ff03405494caf6c69e50e528a
+MISSED   crates/rbitcoin-node/src/run.rs:1107:20: delete ! in run_p2p in 116s build + 25s test
+MISSED   crates/rbitcoin-node/src/run.rs:1123:12: delete ! in run_p2p in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:1142:12: delete ! in run_p2p in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:1274:12: delete ! in run_p2p in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:1426:12: delete ! in run_p2p in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:1456:62: replace >= with < in run_p2p in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:1511:45: replace == with != in run_p2p in 3s build + 25s test
+MISSED   crates/rbitcoin-node/src/run.rs:1512:24: delete ! in run_p2p in 3s build + 25s test
+MISSED   crates/rbitcoin-node/src/run.rs:1771:49: replace || with && in run_p2p in 3s build + 23s test
+MISSED   crates/rbitcoin-node/src/run.rs:1774:68: delete ! in run_p2p in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:2152:5: replace log_settle_waits with () in 6s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:2156:10: replace == with != in log_settle_waits in 6s build + 23s test
+MISSED   crates/rbitcoin-node/src/run.rs:2157:20: replace == with != in log_settle_waits in 2s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:2522:12: delete ! in wait_for_dialable_targets in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:2528:34: replace == with != in wait_for_dialable_targets in 3s build + 25s test
+MISSED   crates/rbitcoin-node/src/run.rs:2529:12: delete ! in wait_for_dialable_targets in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:2531:18: replace > with == in wait_for_dialable_targets in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:2770:48: replace > with >= in startup_seqsigwit_keep in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:2790:72: replace && with || in startup_seqsigwit_keep in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:2790:52: replace && with || in startup_seqsigwit_keep in 3s build + 25s test
+MISSED   crates/rbitcoin-node/src/run.rs:2925:8: delete ! in run_ibd_or_skip in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:2982:9: delete field peerless from struct IbdConfig expression in run_ibd_or_skip in 3s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:3016:24: replace == with != in run_ibd_or_skip in 5s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:3017:26: replace == with != in run_ibd_or_skip in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:3018:28: delete ! in run_ibd_or_skip in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/tor_control.rs:411:60: replace + with - in keep in 3s build + 25s test
+MISSED   crates/rbitcoin-node/src/tor_control.rs:540:14: replace > with >= in read_reply_or_refusal in 3s build + 25s test
+MISSED   crates/rbitcoin-node/src/tor_control.rs:547:17: replace > with >= in read_reply_or_refusal in 3s build + 24s test
+MISSED   crates/rbitcoin-primitives/src/heap_bytes.rs:19:31: replace < with <= in hash_table_bytes in 177s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:114:13: replace arm::Engine::detect -> Option<Self> with None in 176s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:114:13: replace arm::Engine::detect -> Option<Self> with Some(Default::default()) in 18s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:122:13: replace arm::Engine::input with () in 18s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:122:36: replace % with / in arm::Engine::input in 19s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:122:36: replace % with + in arm::Engine::input in 17s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:123:22: replace += with -= in arm::Engine::input in 17s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:123:22: replace += with *= in arm::Engine::input in 16s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:124:23: replace > with == in arm::Engine::input in 18s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:124:23: replace > with < in arm::Engine::input in 17s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:125:46: replace - with + in arm::Engine::input in 18s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:125:46: replace - with / in arm::Engine::input in 15s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:126:43: replace + with - in arm::Engine::input in 17s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:126:43: replace + with * in arm::Engine::input in 17s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:128:34: replace < with == in arm::Engine::input in 19s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:128:34: replace < with > in arm::Engine::input in 18s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:128:34: replace < with <= in arm::Engine::input in 19s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:128:27: replace + with * in arm::Engine::input in 17s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:142:13: replace arm::Engine::finish -> [u8; 32] with [0; 32] in 18s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:142:13: replace arm::Engine::finish -> [u8; 32] with [1; 32] in 16s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:142:33: replace * with + in arm::Engine::finish in 18s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:142:33: replace * with / in arm::Engine::finish in 18s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:143:36: replace % with / in arm::Engine::finish in 18s build + 151s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:143:36: replace % with + in arm::Engine::finish in 16s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:144:39: replace < with == in arm::Engine::finish in 18s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:144:39: replace < with > in arm::Engine::finish in 19s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:144:39: replace < with <= in arm::Engine::finish in 19s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:145:20: replace - with + in arm::Engine::finish in 18s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:145:20: replace - with / in arm::Engine::finish in 17s build + 150s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:147:21: replace - with + in arm::Engine::finish in 17s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:147:21: replace - with / in arm::Engine::finish in 16s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:151:42: replace + with - in arm::Engine::finish in 16s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:151:42: replace + with * in arm::Engine::finish in 16s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:152:45: replace + with - in arm::Engine::finish in 16s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:152:45: replace + with * in arm::Engine::finish in 17s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:162:13: replace arm::Engine::compress with () in 18s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:174:9: replace arm::compress_sha2 with () in 18s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:186:26: replace >= with < in arm::compress_sha2 in 19s build + 148s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:187:29: replace % with / in arm::compress_sha2 in 18s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:187:29: replace % with + in arm::compress_sha2 in 17s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:188:49: replace % with / in arm::compress_sha2 in 15s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:188:49: replace % with + in arm::compress_sha2 in 17s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:188:65: replace % with / in arm::compress_sha2 in 16s build + 149s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:188:65: replace % with + in arm::compress_sha2 in 15s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:188:60: replace + with - in arm::compress_sha2 in 16s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:188:60: replace + with * in arm::compress_sha2 in 16s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:189:39: replace % with / in arm::compress_sha2 in 17s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:189:39: replace % with + in arm::compress_sha2 in 16s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:189:34: replace + with - in arm::compress_sha2 in 16s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:189:34: replace + with * in arm::compress_sha2 in 16s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:190:39: replace % with / in arm::compress_sha2 in 17s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:190:39: replace % with + in arm::compress_sha2 in 15s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:190:34: replace + with - in arm::compress_sha2 in 15s build + 147s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:190:34: replace + with * in arm::compress_sha2 in 16s build + 146s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:193:44: replace % with / in arm::compress_sha2 in 0s build + 0s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:193:44: replace % with + in arm::compress_sha2 in 0s build + 0s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:193:77: replace * with + in arm::compress_sha2 in 0s build + 0s test
+MISSED   crates/rbitcoin-primitives/src/sha256.rs:193:77: replace * with / in arm::compress_sha2 in 0s build + 0s test
