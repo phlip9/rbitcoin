@@ -3196,3 +3196,24 @@ MISSED   crates/rbitcoin-primitives/src/sha256.rs:193:44: replace % with / in ar
 MISSED   crates/rbitcoin-primitives/src/sha256.rs:193:44: replace % with + in arm::compress_sha2 in 0s build + 0s test
 MISSED   crates/rbitcoin-primitives/src/sha256.rs:193:77: replace * with + in arm::compress_sha2 in 0s build + 0s test
 MISSED   crates/rbitcoin-primitives/src/sha256.rs:193:77: replace * with / in arm::compress_sha2 in 0s build + 0s test
+# 48573080089 2 6dbb2f2ec774095ff03405494caf6c69e50e528a
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:308:9: replace HeaderWalk::has_checkpoints -> bool with false in 69s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:628:41: delete ! in log_status in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:815:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:832:9: replace || with && in probe_unprobed_peer in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:833:56: replace < with <= in probe_unprobed_peer in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:841:37: replace > with >= in probe_unprobed_peer in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:906:29: replace == with != in forget_walk_peer in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1015:12: delete ! in apply_split_confirms in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:815:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1235:32: replace == with != in refuse_invalid_linked in 68s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1758:37: replace && with || in advance_tip in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2030:25: replace == with != in known in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:815:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3032:21: replace != with == in remember_milestone in 71s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3064:13: replace != with == in publish_work in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3074:8: delete ! in publish_work in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3728:55: replace && with || in ensure_reserved in 3s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:815:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3802:26: replace == with != in confirmed_chain_tail in 65s build + 22s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:815:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 12s test
