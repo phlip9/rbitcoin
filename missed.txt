@@ -3351,3 +3351,5 @@ MISSED   crates/rbitcoin-query/src/api_read_budget.rs:249:52: replace && with ||
 MISSED   crates/rbitcoin-query/src/api_read_budget.rs:249:66: replace < with <= in ApiReadBudget::next_waiter in 11s build + 66s test
 MISSED   crates/rbitcoin-net/src/chain.rs:3932:42: replace && with || in ChainHub::accept_incoming in 84s build + 48s test
 MISSED   crates/rbitcoin-net/src/chain.rs:5388:9: replace ChainHub::take_header_contextual_checks -> u64 with 1 in 6s build + 48s test
+# 48989347188 2 6dbb2f2ec774095ff03405494caf6c69e50e528a
+MISSED   crates/rbitcoin-net/src/i2p_sam.rs:386:27: replace match guard stream_socket_dead(&e) with false in I2pDialer::stream_connect in 6s build + 28s test

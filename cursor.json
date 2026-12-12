@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
   "new_skip": 9847,
-  "old_index": 8085,
-  "old_name": "crates/rbitcoin-net/src/chain.rs:5725:26: replace < with > in proposal_header_checks",
+  "old_index": 8586,
+  "old_name": "crates/rbitcoin-net/src/i2p_sam.rs:1108:76: replace + with * in i2p_public_destination",
   "new_cap_used": true,
   "run_id": "48989347188",
   "new_len": 19090,
   "old_len": 25268,
   "new_remaining": 9243,
-  "old_remaining": 24868,
-  "completed_new": 260,
-  "completed_old": 400
+  "old_remaining": 24767,
+  "completed_new": 0,
+  "completed_old": 501
 }
