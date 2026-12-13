@@ -3353,3 +3353,30 @@ MISSED   crates/rbitcoin-net/src/chain.rs:3932:42: replace && with || in ChainHu
 MISSED   crates/rbitcoin-net/src/chain.rs:5388:9: replace ChainHub::take_header_contextual_checks -> u64 with 1 in 6s build + 48s test
 # 48989347188 2 6dbb2f2ec774095ff03405494caf6c69e50e528a
 MISSED   crates/rbitcoin-net/src/i2p_sam.rs:386:27: replace match guard stream_socket_dead(&e) with false in I2pDialer::stream_connect in 6s build + 28s test
+# 49118105220 1 6a46b10997165751ecc65bcfcc0494df467404ea
+MISSED   crates/rbitcoin-query/src/lib.rs:4941:17: replace >= with < in fmt_byte_size in 131s build + 96s test
+MISSED   crates/rbitcoin-query/src/lib.rs:4942:23: replace / with % in fmt_byte_size in 11s build + 96s test
+MISSED   crates/rbitcoin-query/src/lib.rs:4942:23: replace / with * in fmt_byte_size in 11s build + 95s test
+MISSED   crates/rbitcoin-query/src/lib.rs:4943:35: replace / with % in fmt_byte_size in 12s build + 96s test
+MISSED   crates/rbitcoin-query/src/lib.rs:4943:35: replace / with * in fmt_byte_size in 11s build + 96s test
+MISSED   crates/rbitcoin-query/src/lib.rs:4943:30: replace * with + in fmt_byte_size in 11s build + 96s test
+MISSED   crates/rbitcoin-query/src/lib.rs:4943:30: replace * with / in fmt_byte_size in 11s build + 95s test
+MISSED   crates/rbitcoin-query/src/lib.rs:4943:23: replace % with / in fmt_byte_size in 11s build + 96s test
+MISSED   crates/rbitcoin-query/src/lib.rs:4943:23: replace % with + in fmt_byte_size in 12s build + 95s test
+MISSED   crates/rbitcoin-query/src/api_read_budget.rs:172:24: replace += with *= in ApiReadBudget::acquire in 13s build + 95s test
+MISSED   crates/rbitcoin-query/src/api_read_budget.rs:236:31: replace % with + in ApiReadBudget::dispatch in 12s build + 95s test
+MISSED   crates/rbitcoin-query/src/api_read_budget.rs:248:47: replace < with <= in ApiReadBudget::next_waiter in 14s build + 96s test
+MISSED   crates/rbitcoin-query/src/api_read_budget.rs:249:52: replace && with || in ApiReadBudget::next_waiter in 11s build + 95s test
+MISSED   crates/rbitcoin-query/src/api_read_budget.rs:249:66: replace < with <= in ApiReadBudget::next_waiter in 11s build + 96s test
+MISSED   crates/rbitcoin-query/src/archive.rs:1591:58: replace < with <= in Query::archive_plan_batch_from_wire in 131s build + 94s test
+MISSED   crates/rbitcoin-query/src/batch_parents.rs:218:18: replace match guard extra.iter().all(|&v| pin.contains_vout(v)) with true in PinOuts::union_full_checked in 133s build + 96s test
+MISSED   crates/rbitcoin-query/src/batch_parents.rs:218:18: replace match guard extra.iter().all(|&v| pin.contains_vout(v)) with false in PinOuts::union_full_checked in 12s build + 96s test
+MISSED   crates/rbitcoin-query/src/block_filter.rs:46:5: replace take_lie_filter_body -> Option<Vec<u8>> with None in 130s build + 95s test
+MISSED   crates/rbitcoin-query/src/block_filter.rs:313:68: replace <= with > in Query::pruned_tweak_witness_miss in 19s build + 96s test
+MISSED   crates/rbitcoin-query/src/block_filter.rs:314:20: replace && with || in Query::pruned_tweak_witness_miss in 11s build + 95s test
+MISSED   crates/rbitcoin-query/src/block_filter.rs:314:23: delete ! in Query::pruned_tweak_witness_miss in 11s build + 96s test
+MISSED   crates/rbitcoin-query/src/catchup.rs:400:14: replace == with != in Query::finalize_sh_unsorted_inner in 13s build + 96s test
+MISSED   crates/rbitcoin-query/src/catchup.rs:402:28: replace > with == in Query::finalize_sh_unsorted_inner in 12s build + 96s test
+MISSED   crates/rbitcoin-query/src/catchup.rs:419:21: replace || with && in Query::finalize_sh_unsorted_inner in 12s build + 96s test
+MISSED   crates/rbitcoin-query/src/catchup.rs:450:52: replace >= with < in Query::backfill_until_sh_tip_ready in 13s build + 95s test
+MISSED   crates/rbitcoin-query/src/catchup.rs:492:51: replace <= with > in Query::backfill_sh_creates_from_class_a in 11s build + 96s test
