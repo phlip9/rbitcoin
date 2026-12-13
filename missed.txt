@@ -3380,3 +3380,6 @@ MISSED   crates/rbitcoin-query/src/catchup.rs:402:28: replace > with == in Query
 MISSED   crates/rbitcoin-query/src/catchup.rs:419:21: replace || with && in Query::finalize_sh_unsorted_inner in 12s build + 96s test
 MISSED   crates/rbitcoin-query/src/catchup.rs:450:52: replace >= with < in Query::backfill_until_sh_tip_ready in 13s build + 95s test
 MISSED   crates/rbitcoin-query/src/catchup.rs:492:51: replace <= with > in Query::backfill_sh_creates_from_class_a in 11s build + 96s test
+# 49118105220 2 6a46b10997165751ecc65bcfcc0494df467404ea
+MISSED   crates/rbitcoin-net/src/peer.rs:1060:21: replace += with *= in AddrTokenBucket::credit in 9s build + 67s test
+MISSED   crates/rbitcoin-net/src/peer.rs:2002:9: delete match arm NetworkMessage::Ping(_) in apply_pre_verack in 11s build + 66s test
