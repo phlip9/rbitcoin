@@ -3654,3 +3654,37 @@ MISSED   crates/rbitcoin-net/src/tx_relay.rs:7437:9: replace MempoolHub::priorit
 MISSED   crates/rbitcoin-net/src/tx_relay.rs:7463:9: replace MempoolHub::list_live -> Vec<(Txid, u64, u64, Transaction)> with vec![] in 12s build + 22s test
 MISSED   crates/rbitcoin-net/src/tx_relay.rs:7478:9: replace MempoolHub::max_weight -> u64 with 0 in 11s build + 22s test
 MISSED   crates/rbitcoin-net/src/tx_relay.rs:7478:9: replace MempoolHub::max_weight -> u64 with 1 in 5s build + 23s test
+# 49790875361 2 6a46b10997165751ecc65bcfcc0494df467404ea
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:7647:34: replace == with != in MempoolHub::try_cmpct_avail in 83s build + 48s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:8915:25: replace > with == in MempoolHub::push_confirm_memory in 7s build + 48s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:8915:25: replace > with >= in MempoolHub::push_confirm_memory in 6s build + 49s test
+MISSED   crates/rbitcoin-node/src/cli.rs:165:16: replace == with != in apply_operator_kvs in 111s build + 24s test
+MISSED   crates/rbitcoin-node/src/cli.rs:168:16: delete ! in apply_operator_kvs in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/cli.rs:288:23: delete ! in cli_main in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:303:13: replace > with == in cli_main in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/cli.rs:649:9: delete match arm crate::error::NodeError::FutureTip | crate::error::NodeError::Init(_) in print_run_err in 3s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:52:19: replace > with >= in parse_btc_to_sat in 113s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:389:9: replace NodeEnv::from_env -> Result<Self, NodeError> with Ok(Default::default()) in 5s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1452:32: delete ! in NodeConfig::ensure_datadir in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2211:22: replace < with == in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/health.rs:239:9: replace <impl Drop for HealthHandle>::drop with () in 111s build + 23s test
+MISSED   crates/rbitcoin-node/src/health.rs:252:8: delete ! in run_health in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/inhibit.rs:71:9: replace <impl Drop for SuspendInhibit>::drop with () in 111s build + 23s test
+MISSED   crates/rbitcoin-node/src/lock.rs:64:26: replace == with != in is_lock_busy_io in 111s build + 24s test
+MISSED   crates/rbitcoin-node/src/run.rs:59:9: replace NodeHandle::shutdown -> Result<(), NodeError> with Ok(()) in 5s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:919:31: replace == with != in run_p2p in 3s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1020:16: delete ! in run_p2p in 2s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1059:51: replace < with > in run_p2p in 2s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1136:9: replace && with || in run_p2p in 3s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1135:9: replace && with || in run_p2p in 4s build + 5s test
+MISSED   crates/rbitcoin-node/src/run.rs:1135:12: delete ! in run_p2p in 3s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1332:39: delete ! in run_p2p in 3s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1663:37: replace + with - in run_p2p in 3s build + 3s test
+MISSED   crates/rbitcoin-node/src/run.rs:1692:35: replace >= with < in run_p2p in 2s build + 3s test
+MISSED   crates/rbitcoin-node/src/run.rs:1904:49: replace + with - in run_p2p in 4s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1904:49: replace + with * in run_p2p in 3s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1942:87: replace / with % in run_p2p in 4s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1942:87: replace / with * in run_p2p in 3s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1943:52: replace / with % in run_p2p in 3s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1943:52: replace / with * in run_p2p in 3s build + 4s test
+MISSED   crates/rbitcoin-node/src/run.rs:1966:22: replace != with == in run_p2p in 3s build + 4s test
