@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
-  "new_skip": 11563,
-  "old_index": 14716,
-  "old_name": "crates/rbitcoin-query/src/sp_tweaks.rs:971:44: replace - with / in Query::block_sp_outpoints",
+  "new_skip": 12107,
+  "old_index": 15297,
+  "old_name": "crates/rbitcoin-query/src/connect_facade.rs:51:5: replace accept_and_connect_block -> Result<rbitcoin_primitives::Fk, ConfirmError> with Ok(Default::default())",
   "new_cap_used": true,
-  "run_id": "50236015962",
+  "run_id": "50450514773",
   "new_len": 19202,
   "old_len": 25190,
-  "new_remaining": 7639,
-  "old_remaining": 24392,
-  "completed_new": 0,
-  "completed_old": 798
+  "new_remaining": 7095,
+  "old_remaining": 24609,
+  "completed_new": 544,
+  "completed_old": 581
 }
