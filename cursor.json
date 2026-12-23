@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
-  "new_skip": 13293,
-  "old_index": 19293,
-  "old_name": "crates/rbitcoin-store/src/hashhead.rs:1039:55: replace * with + in SlotPageCache<'a>::read_slot",
+  "new_skip": 13493,
+  "old_index": 19440,
+  "old_name": "crates/rbitcoin-store/src/head_resolve_stats.rs:261:18: replace < with == in sealed_age_for_fk",
   "new_cap_used": true,
-  "run_id": "50996383033",
+  "run_id": "51267213311",
   "new_len": 19202,
   "old_len": 25190,
-  "new_remaining": 5909,
-  "old_remaining": 24698,
-  "completed_new": 0,
-  "completed_old": 492
+  "new_remaining": 5709,
+  "old_remaining": 25043,
+  "completed_new": 200,
+  "completed_old": 147
 }
