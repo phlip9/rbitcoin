@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
-  "new_skip": 14224,
-  "old_index": 22342,
-  "old_name": "crates/rbitcoin-store/src/spend_durable.rs:32:9: replace SpendDurable::annotated_through -> u32 with 0",
+  "new_skip": 14502,
+  "old_index": 22757,
+  "old_name": "crates/rbitcoin-store/src/store_secret.rs:37:9: replace <impl std::fmt::Debug for StoreSecret>::fmt -> std::fmt::Result with Ok(Default::default())",
   "new_cap_used": true,
-  "run_id": "51743989917",
+  "run_id": "51910923898",
   "new_len": 19202,
   "old_len": 25190,
-  "new_remaining": 4978,
-  "old_remaining": 24366,
-  "completed_new": 0,
-  "completed_old": 824
+  "new_remaining": 4700,
+  "old_remaining": 24775,
+  "completed_new": 278,
+  "completed_old": 415
 }

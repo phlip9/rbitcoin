@@ -4716,3 +4716,56 @@ MISSED   crates/rbitcoin-store/src/sp_tweaks_uring.rs:120:19: replace >= with < 
 MISSED   crates/rbitcoin-store/src/sp_tweaks_uring.rs:123:21: replace == with != in run_preads in 3s build + 9s test
 MISSED   crates/rbitcoin-store/src/sp_tweaks_uring.rs:147:20: replace += with *= in run_preads in 3s build + 10s test
 MISSED   crates/rbitcoin-store/src/sp_tweaks_uring.rs:287:8: delete ! in load_tweak_wave in 3s build + 9s test
+# 51910923898 1 6a46b10997165751ecc65bcfcc0494df467404ea
+MISSED   crates/rbitcoin-store/src/chain.rs:856:33: replace && with || in HeaderTxsTable::fd_pair in 137s build + 115s test
+MISSED   crates/rbitcoin-store/src/compact.rs:135:64: replace && with || in classify_script in 135s build + 115s test
+MISSED   crates/rbitcoin-store/src/compact.rs:135:27: replace && with || in classify_script in 15s build + 116s test
+MISSED   crates/rbitcoin-store/src/compact.rs:138:27: replace && with || in classify_script in 15s build + 114s test
+MISSED   crates/rbitcoin-store/src/compact.rs:300:27: replace && with || in canonical_op_return_push in 15s build + 115s test
+MISSED   crates/rbitcoin-store/src/create_loc.rs:204:34: replace / with * in CreateLoc::truncate_to_count in 142s build + 115s test
+MISSED   crates/rbitcoin-store/src/create_loc.rs:493:26: replace < with == in CreateLoc::pread_windows in 13s build + 115s test
+MISSED   crates/rbitcoin-store/src/create_loc.rs:493:26: replace < with > in CreateLoc::pread_windows in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/create_loc.rs:493:26: replace < with <= in CreateLoc::pread_windows in 14s build + 115s test
+MISSED   crates/rbitcoin-store/src/create_loc.rs:495:44: replace != with == in CreateLoc::pread_windows in 15s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:25:22: replace || with && in checkpoint_fit in 139s build + 113s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:28:25: replace / with * in checkpoint_fit in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:30:14: replace > with >= in checkpoint_fit in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:53:22: replace || with && in checkpoint_prefix in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:112:20: replace != with == in ovf_row_matches_slot in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:115:47: replace != with == in ovf_row_matches_slot in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:118:40: replace && with || in ovf_row_matches_slot in 13s build + 115s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:118:35: replace == with != in ovf_row_matches_slot in 15s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:118:51: replace >= with < in ovf_row_matches_slot in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:119:38: replace && with || in ovf_row_matches_slot in 15s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:122:21: replace || with && in ovf_row_matches_slot in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:369:35: replace != with == in DeltaLoc::truncate_to_zero_header_first in 15s build + 115s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:398:34: replace / with * in DeltaLoc::truncate_to_count in 14s build + 115s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:412:29: replace <= with > in DeltaLoc::fit_off_and_ovf in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:414:60: replace * with / in DeltaLoc::fit_off_and_ovf in 14s build + 115s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:418:35: replace != with == in DeltaLoc::fit_off_and_ovf in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:695:51: replace > with >= in load_ovf in 15s build + 115s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:752:27: replace * with + in refuse_ovf_hole in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:761:23: replace * with + in refuse_ovf_hole in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:761:23: replace * with / in refuse_ovf_hole in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:778:26: replace > with >= in refuse_ovf_hole in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/spend_durable.rs:73:5: replace unix_ms -> u64 with 0 in 134s build + 115s test
+MISSED   crates/rbitcoin-store/src/spend_durable.rs:73:5: replace unix_ms -> u64 with 1 in 15s build + 115s test
+MISSED   crates/rbitcoin-store/src/spender_table.rs:202:9: replace SpenderTable::flush_async -> Result<(), StoreError> with Ok(()) in 135s build + 114s test
+MISSED   crates/rbitcoin-store/src/store.rs:955:9: replace Store::head_unsynced_first_fk -> u64 with 0 in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/store.rs:955:9: replace Store::head_unsynced_first_fk -> u64 with 1 in 15s build + 114s test
+MISSED   crates/rbitcoin-store/src/store.rs:985:48: replace - with + in Store::connected_in_unsynced_head in 14s build + 115s test
+MISSED   crates/rbitcoin-store/src/store.rs:985:48: replace - with / in Store::connected_in_unsynced_head in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/store.rs:1513:9: replace Store::clear_durable_seqsigwit -> Result<(), StoreError> with Ok(()) in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/store.rs:1837:9: replace Store::tx_create_loc_count -> u64 with 0 in 134s build + 113s test
+MISSED   crates/rbitcoin-store/src/store.rs:2348:22: replace > with >= in Store::repair_strong_not_on_fence in 13s build + 115s test
+MISSED   crates/rbitcoin-store/src/store.rs:2371:26: replace || with && in Store::strong_suffix_end_fk in 13s build + 115s test
+MISSED   crates/rbitcoin-store/src/store.rs:2378:19: replace < with <= in Store::strong_suffix_end_fk in 13s build + 115s test
+MISSED   crates/rbitcoin-store/src/store.rs:2405:25: replace - with + in Store::clear_class_c_run in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/store.rs:2406:18: replace <= with > in Store::clear_class_c_run in 14s build + 114s test
+MISSED   crates/rbitcoin-store/src/store.rs:2419:9: replace Store::class_c_l2_resident_bytes -> u64 with 0 in 13s build + 114s test
+MISSED   crates/rbitcoin-store/src/store.rs:2419:9: replace Store::class_c_l2_resident_bytes -> u64 with 1 in 15s build + 115s test
+MISSED   crates/rbitcoin-store/src/store.rs:2694:16: replace == with != in Store::utxo_view_stamp in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/store.rs:2694:12: replace & with | in Store::utxo_view_stamp in 3s build + 10s test
+MISSED   crates/rbitcoin-store/src/store.rs:2694:12: replace & with ^ in Store::utxo_view_stamp in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/store.rs:2817:24: replace match guard p <= height with true in Store::sync_spend_checkpoint in 3s build + 9s test
+MISSED   crates/rbitcoin-store/src/store.rs:3383:17: replace < with <= in open_layout_rewrite_current in 3s build + 9s test
