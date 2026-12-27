@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
   "new_skip": 14797,
-  "old_index": 23654,
-  "old_name": "crates/rbitcoin-store/src/tx_table/mod.rs:4231:9: replace TxTable::take_pending_queued -> Vec<([u8; 32], Fk)> with vec![([1; 32], Default::default())]",
+  "old_index": 24286,
+  "old_name": "crates/rbitcoin-store/src/var_table.rs:591:9: replace VarTable::publish_end with ()",
   "new_cap_used": true,
   "run_id": "52069858567",
   "new_len": 19202,
   "old_len": 25190,
   "new_remaining": 4405,
-  "old_remaining": 24990,
-  "completed_new": 295,
-  "completed_old": 200
+  "old_remaining": 24558,
+  "completed_new": 0,
+  "completed_old": 632
 }
