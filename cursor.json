@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
   "new_skip": 15019,
-  "old_index": 24501,
-  "old_name": "crates/rbitcoin-store/src/tx_table/packed.rs:12:5: replace encode_output_run_secret with ()",
+  "old_index": 25126,
+  "old_name": "crates/rbitcoin-test/src/jsonrpc.rs:15:5: replace try_jsonrpc -> std::io::Result<Value> with Ok(Default::default())",
   "new_cap_used": true,
   "run_id": "52247883931",
   "new_len": 19202,
   "old_len": 25190,
   "new_remaining": 4183,
-  "old_remaining": 24975,
-  "completed_new": 222,
-  "completed_old": 215
+  "old_remaining": 24565,
+  "completed_new": 0,
+  "completed_old": 625
 }
