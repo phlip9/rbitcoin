@@ -5343,3 +5343,7 @@ MISSED   crates/rbitcoin-consensus/src/block/mod.rs:732:20: replace < with <= in
 MISSED   crates/rbitcoin-consensus/src/block/mod.rs:815:52: replace && with || in bip16_active_from_prev_mtp in 1s build + 2s test
 MISSED   crates/rbitcoin-consensus/src/block/mod.rs:815:23: replace == with != in bip16_active_from_prev_mtp in 1s build + 2s test
 MISSED   crates/rbitcoin-consensus/src/block/mod.rs:815:67: replace == with != in bip16_active_from_prev_mtp in 1s build + 2s test
+# 52474989609 2 6a46b10997165751ecc65bcfcc0494df467404ea
+MISSED   crates/rbitcoin-consensus/src/block/mod.rs:1463:22: replace > with >= in reject_one_create in 16s build + 95s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1001:45: replace - with / in eval_script in 140s build + 95s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1101:53: replace == with != in outspend_slot in 5s build + 24s test
