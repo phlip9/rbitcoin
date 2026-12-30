@@ -5425,3 +5425,25 @@ MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1358:17: replace && with || in ibd_o
 MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1357:17: replace && with || in ibd_outcome_cancellable in 3s build + 17s test
 MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1357:28: replace < with <= in ibd_outcome_cancellable in 3s build + 17s test
 MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1416:38: replace >= with < in ibd_outcome_cancellable in 3s build + 16s test
+# 52702183319 2 6a46b10997165751ecc65bcfcc0494df467404ea
+MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:622:16: replace || with && in collect_height_band in 71s build + 21s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1221:65: delete ! in rewind_after_load_reject in 72s build + 21s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1289:5: replace take_lookup_wave_faults -> u64 with 0 in 3s build + 21s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1289:5: replace take_lookup_wave_faults -> u64 with 1 in 2s build + 21s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1626:13: replace < with <= in split_wave_into_load_batches_kind in 2s build + 21s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:107:30: replace >= with < in drain_ready_peer_and_body_events in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:129:44: replace && with || in drain_ready_peer_and_body_events in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:129:18: replace < with <= in drain_ready_peer_and_body_events in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:129:65: replace < with <= in drain_ready_peer_and_body_events in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:136:24: replace += with *= in drain_ready_peer_and_body_events in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:205:9: replace || with && in try_enqueue_ordered_header in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:204:9: replace || with && in try_enqueue_ordered_header in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:204:33: replace == with != in try_enqueue_ordered_header in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:205:27: replace == with != in try_enqueue_ordered_header in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:206:50: delete ! in try_enqueue_ordered_header in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:216:69: replace > with < in try_enqueue_ordered_header in 1s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:281:27: replace || with && in ensure_accepted_prefix in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:877:17: replace || with && in plan_linked in 2s build + 13s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1159:35: replace && with || in answer_probe in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1232:21: replace match guard headers.is_empty() with false in answer_probe in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1417:14: replace > with == in log_learned_addrs in 2s build + 11s test
