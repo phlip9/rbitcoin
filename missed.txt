@@ -5523,3 +5523,16 @@ MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:834:56: replace < with <= in
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:842:37: replace > with >= in probe_unprobed_peer in 2s build + 12s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:907:29: replace == with != in forget_walk_peer in 2s build + 12s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1016:12: delete ! in apply_split_confirms in 2s build + 12s test
+# 52923342185 2 6a46b10997165751ecc65bcfcc0494df467404ea
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:816:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1236:32: replace == with != in refuse_invalid_linked in 109s build + 28s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1759:37: replace && with || in advance_tip in 4s build + 27s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2031:25: replace == with != in known in 4s build + 28s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:816:13: delete field matched from struct Self expression in WitnessLead::retire in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3033:21: replace != with == in remember_milestone in 105s build + 28s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3065:13: replace != with == in publish_work in 4s build + 27s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3075:8: delete ! in publish_work in 4s build + 28s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3729:55: replace && with || in ensure_reserved in 4s build + 27s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:816:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3803:26: replace == with != in confirmed_chain_tail in 109s build + 27s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:816:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 16s test
