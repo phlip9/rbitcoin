@@ -5536,3 +5536,55 @@ MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3729:55: replace && with || 
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:816:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 17s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3803:26: replace == with != in confirmed_chain_tail in 109s build + 27s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:816:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 16s test
+# 53108263451 1 6a46b10997165751ecc65bcfcc0494df467404ea
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:206:5: replace sh_extract_workers -> usize with 1 in 134s build + 94s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:666:9: replace SpillKind::stopped -> &'static str with "" in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:666:9: replace SpillKind::stopped -> &'static str with "xyzzy" in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:683:9: replace <impl SpillMap for Key16PackMap>::is_empty -> bool with false in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:697:9: replace <impl SpillMap for PostPackMap>::is_empty -> bool with false in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:998:14: replace < with <= in merge_sorted_unique_fks in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:1000:21: replace < with <= in merge_sorted_unique_fks in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:1005:43: replace < with <= in merge_sorted_unique_fks in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:1009:43: replace > with >= in merge_sorted_unique_fks in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:1014:23: replace += with *= in merge_sorted_unique_fks in 15s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:1015:23: replace += with *= in merge_sorted_unique_fks in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:2251:12: delete ! in materialize_sh_unsorted_from_class_a in 15s build + 94s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:2253:39: replace > with == in materialize_sh_unsorted_from_class_a in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:2275:32: replace == with != in materialize_sh_unsorted_from_class_a in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_mphf.rs:43:8: replace ^ with | in mix_key16 in 125s build + 92s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:434:18: replace > with >= in split_last_chunk_for_extent in 125s build + 92s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:435:25: replace + with - in split_last_chunk_for_extent in 15s build + 94s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:435:25: replace + with * in split_last_chunk_for_extent in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/seg_pair.rs:49:26: replace != with == in SegPair::cut_inside_body in 125s build + 92s test
+MISSED   crates/rbitcoin-store/src/seg_pair.rs:169:58: replace && with || in SegDirs::open in 20s build + 93s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:575:24: replace > with == in SegmentedTxHead::insert_many_with in 130s build + 93s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:575:24: replace > with >= in SegmentedTxHead::insert_many_with in 15s build + 93s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:696:58: replace == with != in SegmentedTxHead::find_candidate in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:857:20: delete ! in SegmentedTxHead::sealed_segment_cands in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:895:9: replace SegmentedTxHead::flush_after_rebuild -> Result<(), StoreError> with Ok(()) in 31s build + 92s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:1010:20: delete ! in SegmentedTxHead::open_new_locked in 30s build + 93s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:1293:29: replace && with || in SegmentedTxHead::drop_segments_past in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:1510:57: delete ! in refuse_legacy_mono_head in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:145:24: replace < with <= in <impl Drop for StagedBlocks<'_>>::drop in 133s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:306:47: replace || with && in SpTweaksTable::open_or_create in 15s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:520:54: replace > with >= in SpTweaksTable::read_height_bytes_range in 15s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:621:25: replace < with == in SpTweaksTable::stage_blocks::undo_slot_plan in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:621:25: replace < with > in SpTweaksTable::stage_blocks::undo_slot_plan in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:621:25: replace < with <= in SpTweaksTable::stage_blocks::undo_slot_plan in 15s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:634:44: replace + with * in SpTweaksTable::stage_blocks in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:646:27: replace + with - in SpTweaksTable::stage_blocks in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:646:27: replace + with * in SpTweaksTable::stage_blocks in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:831:30: replace < with <= in SpTweaksTable::truncate_keep_slots in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:841:23: replace < with <= in SpTweaksTable::truncate_keep_slots in 13s build + 94s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:181:5: replace solicit_track -> (Arc<Mutex<super::state::BlockHashSet>>, Arc<AtomicU64>, Arc<AtomicU64>,) with (Arc::new(Mutex::new(Default::default())), Arc::new(Default::default()), Arc::new(Default::default())) in 93s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:754:5: replace read_platform_rss -> ProcessRss with Default::default() in 94s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:771:5: replace read_platform_rss -> ProcessRss with Default::default() in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:783:5: replace fill_rss_from_rusage with () in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:793:11: replace == with != in fill_rss_from_rusage in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:794:44: replace / with % in fill_rss_from_rusage in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:794:44: replace / with * in fill_rss_from_rusage in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:860:8: replace / with % in ns_ms in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:860:8: replace / with * in ns_ms in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:594:30: replace && with || in log_progress_tick in 97s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:61:41: replace != with == in IbdReorgState::hold_body in 96s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:514:34: replace == with != in extend_valid_header_tip in 3s build + 23s test
