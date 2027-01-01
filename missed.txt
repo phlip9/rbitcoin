@@ -5588,3 +5588,11 @@ MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:860:8: replace / with * in ns_m
 MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:594:30: replace && with || in log_progress_tick in 97s build + 24s test
 MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:61:41: replace != with == in IbdReorgState::hold_body in 96s build + 24s test
 MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:514:34: replace == with != in extend_valid_header_tip in 3s build + 23s test
+# 53108263451 2 6a46b10997165751ecc65bcfcc0494df467404ea
+MISSED   crates/rbitcoin-ibd/src/ibd/status.rs:137:9: replace LoopSample::assign_ms -> u64 with 1 in 99s build + 27s test
+MISSED   crates/rbitcoin-ibd/src/ibd/status.rs:140:9: replace LoopSample::drain_ms -> u64 with 0 in 4s build + 27s test
+MISSED   crates/rbitcoin-ibd/src/ibd/status.rs:140:9: replace LoopSample::drain_ms -> u64 with 1 in 4s build + 27s test
+MISSED   crates/rbitcoin-ibd/src/ibd/status.rs:143:9: replace LoopSample::status_scan_ms -> u64 with 0 in 4s build + 27s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:335:18: delete ! in trust_script_reason in 131s build + 95s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1305:80: replace > with == in ActiveMempool::maybe_compact in 11s build + 97s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:334:9: replace Mempool::clear_dirty with () in 136s build + 96s test

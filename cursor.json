@@ -1,14 +1,14 @@
 {
   "new_base": "4fe38d468d12c22aa86b687bcbc460f4adbcfd4e",
   "new_skip": 16428,
-  "old_index": 5520,
-  "old_name": "crates/rbitcoin-ibd/src/ibd/state.rs:630:78: replace == with != in IbdWorkState::try_set_path_slot",
+  "old_index": 7505,
+  "old_name": "crates/rbitcoin-net/src/chain.rs:395:29: replace || with && in parse_invalid_file",
   "new_cap_used": true,
   "run_id": "53108263451",
   "new_len": 19202,
   "old_len": 25190,
   "new_remaining": 2774,
-  "old_remaining": 24708,
-  "completed_new": 355,
-  "completed_old": 482
+  "old_remaining": 23205,
+  "completed_new": 0,
+  "completed_old": 1985
 }
